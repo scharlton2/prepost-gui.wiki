@@ -1,5 +1,3 @@
-###Syncing a repository that was forked to the original repository
- 
 See https://help.github.com/articles/syncing-a-fork/,
 https://help.github.com/articles/configuring-a-remote-for-a-fork/,
 https://help.github.com/articles/pushing-to-a-remote/
