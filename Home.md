@@ -19,12 +19,15 @@ Commits to [master] will be stored in a local branch, [upstream/master].
     $ git fetch upstream
 
 Verify that the correct local branch is selected, if not check it out
+
     $ git checkout master
 
 Merge the changes from [upstream/master] into your local [master] branch.
 This brings your forks [master] branch into sync with the upstream
 repository, without losing your local changes.
+
     $ git merge upstream/master
 
 Push the changes to your forked repository
+
     $ git push origin master
