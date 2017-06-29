@@ -9,7 +9,7 @@ Open Git Bash and cd to local repository
 If necessary add upstream remote to sync with (original that was forked)
 (verify using 'git remote -v')
 
-    $ git remote add upstream https://github.com/i-RIC/prepost-gui.git
+    $ git remote add upstream git@github.com:i-RIC/prepost-gui.git
 
 Fetch the branches and their respective commits from the upstream repository.
 Commits to [master] will be stored in a local branch, [upstream/master].
