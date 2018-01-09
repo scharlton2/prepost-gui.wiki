@@ -6,26 +6,26 @@ Open Git Bash and cd to local repository
      
     $ cd /c/prepost-gui
 
-If necessary add upstream remote to sync with (original that was forked)
+If necessary add upstream remote [iric] to sync with (original that was forked)
 (verify using 'git remote -v')
 
-    $ git remote add upstream git@github.com:i-RIC/prepost-gui.git
+    $ git remote add iric git@github.com:i-RIC/prepost-gui.git
 
-Fetch the branches and their respective commits from the upstream repository.
-Commits to [master] will be stored in a local branch, [upstream/master].
+Fetch the branches and their respective commits from all remote repositories.
+Commits to [master] will be stored in a local branch, [iric/master].
 
-    $ git fetch upstream
+    $ git fetch --all
 
-Verify that the correct local branch is selected, if not check it out
+Verify that the correct local branch is selected [master], if not check it out
 
     $ git checkout master
 
-Merge the changes from [upstream/master] into your local [master] branch.
-This brings your forks [master] branch into sync with the upstream
-repository, without losing your local changes.
+Merge the changes from [iric/master] into your local [master] branch.
+This brings your local branch [master] into sync with the upstream
+repository [iric], without losing your local changes.
 
-    $ git merge upstream/master
+    $ git merge iric/master
 
-Push the changes to your forked repository
+Push the changes to your remote forked repository [origin]
 
     $ git push origin master
