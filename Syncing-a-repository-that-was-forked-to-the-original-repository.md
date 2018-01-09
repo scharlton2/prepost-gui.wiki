@@ -11,6 +11,18 @@ If necessary add upstream remote [iric] to sync with (original that was forked)
 
     $ git remote add iric git@github.com:i-RIC/prepost-gui.git
 
+Verify remotes.
+
+    $ git remote -v
+    iric    git@github.com:i-RIC/prepost-gui.git (fetch)
+    iric    git@github.com:i-RIC/prepost-gui.git (push)
+    keisuke git@github.com:kskinoue0612/prepost-gui.git (fetch)
+    keisuke git@github.com:kskinoue0612/prepost-gui.git (push)
+    leon    git@github.com:Leon-Zhang/prepost-gui.git (fetch)
+    leon    git@github.com:Leon-Zhang/prepost-gui.git (push)
+    origin  git@github.com:scharlton2/prepost-gui.git (fetch)
+    origin  git@github.com:scharlton2/prepost-gui.git (push)
+
 Fetch the branches and their respective commits from all remote repositories.
 Commits to [master] will be stored in a local branch, [iric/master].
 
