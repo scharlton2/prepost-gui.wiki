@@ -1,4 +1,4 @@
-###Based on Pro Git, Second Edition
+### Based on Pro Git, Second Edition
 
 see https://git-scm.com/book/en/v2/Distributed-Git-Distributed-Workflows#Integration-Manager-Workflow
 
