@@ -121,7 +121,9 @@
     # However, if you remove everything, the rebase will be aborted.
     #
     # Note that empty commits are commented out
-    
+***
+### Save and close default editor
+***
     $ git rebase -i master
     error: could not apply 2cde4ca6... PreProcessorDataModelInterface now has function to ... geoDataTopDataItem.
     
