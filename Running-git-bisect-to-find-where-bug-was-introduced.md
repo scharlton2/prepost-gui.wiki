@@ -71,7 +71,13 @@ Date:   Wed Jan 23 11:12:55 2019 +0900
     Calculated result function implemented.
 
 :040000 040000 8c0bead585f2089deb2e5ba8d64c0dc52f10a11b 287ddcae26f47598089196008e016a5b53751c08 M      libs
-
+```
+And to end the session:
+```
 charlton@iric-jenkins MINGW64 /c/prepost-gui ((3b2d9c1a...)|BISECTING)
-$
+$ git bisect reset
+Previous HEAD position was 3b2d9c1a... Refactoring: PostZonePointSeriesDataContainer implementation is moved from header to source.
+HEAD is now at 75a8fd8e... Merge pull request #444 from kskinoue0612/compound_refactor
+M       tools/data/dirExt.prop
+
 ```
