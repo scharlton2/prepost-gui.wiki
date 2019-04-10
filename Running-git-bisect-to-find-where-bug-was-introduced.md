@@ -22,10 +22,6 @@ charlton@iric-jenkins MINGW64 /c/prepost-gui ((75a8fd8e...)|BISECTING)
 $ git bisect good
 
 charlton@iric-jenkins MINGW64 /c/prepost-gui ((75a8fd8e...)|BISECTING)
-$ git bisect master
-usage: git bisect [help|start|bad|good|new|old|terms|skip|next|reset|visualize|replay|log|run]
-
-charlton@iric-jenkins MINGW64 /c/prepost-gui ((75a8fd8e...)|BISECTING)
 $ git bisect bad master
 Bisecting: 98 revisions left to test after this (roughly 7 steps)
 [eb56bb5140c659aebb659624fdfb0dff7cb2e26d] Refactoring: GeoDataRiverSurvey::MouseShiftRiverPathCenterCommand is moved to separated files.
