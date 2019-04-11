@@ -1,3 +1,19 @@
+I assumed that it was correctly running at the beginning of November 2018.  I used the history for the definition.xml file: https://github.com/i-RIC/online_update/commits/master/prod_src/packages/gui.prepost/data/definition.xml
+
+to get the github-sha1 value (75a8fd8e98f72ced1cafa79149074983c822531a) from the Nov 8, 2018 commit:
+
+https://github.com/i-RIC/online_update/commit/74a9daa2b71fd457dc09a80637f85c34aa9854db#diff-b6ba5f4ccf8df04c8fb1dc54b8293547
+
+This is the commit I verified to be 'good' and started the bisection with.
+
+I assumed that it was correctly running at the beginning of November 2018.  I used the history for the definition.xml file: https://github.com/i-RIC/online_update/commits/master/prod_src/packages/gui.prepost/data/definition.xml
+
+to get the github-sha1 value (75a8fd8e98f72ced1cafa79149074983c822531a) from the Nov 8, 2018 commit:
+
+https://github.com/i-RIC/online_update/commit/74a9daa2b71fd457dc09a80637f85c34aa9854db#diff-b6ba5f4ccf8df04c8fb1dc54b8293547
+
+This is the commit I verified to be 'good' and started the bisection with.
+
 ```
 charlton@iric-jenkins MINGW64 /c/prepost-gui (master)
 $ git checkout 75a8fd8e98f72ced1cafa79149074983c822531a
